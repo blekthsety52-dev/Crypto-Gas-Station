@@ -1,0 +1,5 @@
+{
+  "name": "Crypto Gas Station",
+  "description": "A micro-funding service for new wallets with rate limiting, audit logs, and an admin dashboard.",
+  "requestFramePermissions": []
+}
